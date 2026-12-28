@@ -163,12 +163,14 @@ circle(618,634,13,(255,214,102))
 # mug of cocoa in right flipper + steam
 line(738,700,788,730,34,(34,42,60))
 rect(772,700,846,778,(64,140,170)); ellipse(809,702,37,12,(110,70,44)); ellipse(809,700,28,8,(146,96,58))
+circle(792,694,10,(255,250,240)); circle(820,692,12,(255,250,240))  # marshmallows bobbing on the cocoa
 arc(852,738,24,math.radians(-80),math.radians(80),10,(64,140,170))
 circle(809,742,17,(255,240,210))
 for sx in [792,818]:
     pts=[(sx+10*math.sin(i/9*math.pi),684-i*6) for i in range(10)]
     for i in range(9): line(pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1],5,(235,245,250))
-# lantern at feet
+# lantern at feet, with a soft warm halo so it reads as a second light source
+circle(477,858,58,(255,206,92),0.16); circle(477,858,38,(255,220,130),0.18)
 rect(452,826,502,890,(38,44,62)); rect(460,836,494,880,(255,204,92)); circle(477,858,13,(255,244,190))
 arc(477,828,20,math.radians(180),math.radians(360),6,(38,44,62))
 
